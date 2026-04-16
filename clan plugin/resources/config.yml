@@ -1,0 +1,6 @@
+# Configuração do banco de dados
+database:
+  type: sqlite
+  sqlite:
+    file: clans.db
+  worker-limit: 1

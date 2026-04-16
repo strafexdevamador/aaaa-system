@@ -1,0 +1,19 @@
+---
+name: libasynql
+authors:
+- SOFe
+antigen: poggit\libasynql
+version: 4.2.3
+api:
+- 5.0.0
+build:
+  builder: PoggitCI/1.0-beta/beta virion/1.0
+  builderName: poggit
+  buildTime: "2026-02-08T06:23:07+00:00"
+  poggitBuildId: 191348
+  buildClass: Dev
+  projectId: 287
+  projectBuildNumber: 215
+  fromCommit: 0cb1cb8451513d9fd2e903f7652083fe7b7d6717
+  poggitResourceId: 262723
+...

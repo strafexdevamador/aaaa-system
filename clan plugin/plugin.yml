@@ -1,0 +1,18 @@
+name: ClanSystem
+main: ClanSystem\ClanSystem
+version: 1.0.0
+api: 5.0.0
+author: SeuNome
+description: Sistema avançado de clãs com módulo XC
+website: 
+
+permissions:
+  clan.command:
+    default: true
+    description: Permissão para usar o comando /clan
+  xc.command:
+    default: true
+    description: Permissão para usar o comando /xc
+  xc.admin:
+    default: op
+    description: Permissão para administrar partidas XC
